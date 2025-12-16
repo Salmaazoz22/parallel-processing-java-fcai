@@ -1,8 +1,8 @@
 # Monte Carlo Estimation of π - Project 3
 
-**Course:** Parallel proceesing
+**Course:** Parallel proceesing and high computing
 **Institution:** Faculty of Computers and Artificial Intelligence, Helwan University  
-**Academic Year:** 2024-2025
+**Academic Year:** 2025-2026
 
 ## Team Members
 
