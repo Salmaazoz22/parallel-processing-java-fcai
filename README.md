@@ -1,6 +1,6 @@
 # Monte Carlo Estimation of π - Project 3
 
-**Course:** Concurrent & Distributed Programming  
+**Course:** Parallel proceesing
 **Institution:** Faculty of Computers and Artificial Intelligence, Helwan University  
 **Academic Year:** 2024-2025
 
